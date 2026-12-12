@@ -1,0 +1,6 @@
+{
+  "name": "Cut Zone Unisex Salon — Barber Appointment & Grooming",
+  "description": "Book haircuts, beard grooming, facials, and salon appointments online at Cut Zone Unisex Salon in Greater Noida with live barber slots and Razorpay checkout.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
